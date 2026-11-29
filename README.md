@@ -1,23 +1,23 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.22.1 正式版
-### 互動桌面萌寵 ✕ 手機跨裝置工作站 ✕ 🎙 錄音剪輯 ✕ 班級名單・座位表・桌上名牌 ✕ 全能課堂教學神器
+# 🐾 PuppySprite《汪汪小精靈》v2.26.9 正式版
+### 互動桌面萌寵 ✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.22.1%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.26.9%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
 <br/>
 
 **PuppySprite《汪汪小精靈》** 是一隻會在桌面陪您上課、備課的小狗（也可以換成 3D 角色），同時也是老師的**教學百寶箱**。  
-手機拍照自動貼進電腦、手機講話電腦直接打字、截圖去背與取字、影片字幕即時翻譯、**螢幕錄影**、**🎙 錄音機（可錄電腦聲音、剪輯後存 MP3）**，還有**👥 班級名單、🪑 座位表、🪪 桌上名牌、⏰ 定時提醒**、**📷 螢幕 QR 掃描**、**⏳ 粉紅沙漏倒數**、**午睡用的 🐠 海底世界**、**可加注音、可直行的 📒 聯絡簿黑板**和**定時自動播放的 📢 常用廣播**，再加上聚光燈、螢幕畫筆、計分板、倒數計時等全套課堂教具，讓備課與上課都更輕鬆！
+手機拍照自動貼進電腦、手機講話電腦直接打字、截圖去背與取字、影片字幕即時翻譯、**螢幕錄影**、**🎙 錄音機（可錄電腦聲音、剪輯後存 MP3）**，還有**📅 課表、✅ 作業繳交、🙋 上學打卡、🗳 即時投票／小測驗、🖨 名單列印、📐 各科畫板、✏️ 便利貼手寫**，以及**👥 班級名單、🪑 座位表、🪪 桌上名牌、⏰ 定時提醒**、**📷 螢幕 QR 掃描**、**⏳ 粉紅沙漏倒數**、**午睡用的 🐠 海底世界**、**可加注音、可直行的 📒 聯絡簿黑板**和**定時自動播放的 📢 常用廣播**，再加上聚光燈、螢幕畫筆、計分板、倒數計時等全套課堂教具，讓備課與上課都更輕鬆！
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.22.1/PuppySpriteInstall_v2.22.1.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.26.9/PuppySpriteInstall_v2.26.9.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.22.1/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.26.9/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
@@ -25,7 +25,23 @@
 
 ---
 
-## 🆕 v2.22.1 新功能一覽
+## 🆕 v2.26.9 新功能一覽（v2.23 ～ v2.26 累積更新）
+
+| 新功能 | 一句話說明 |
+|---|---|
+| 📅 **課表（NEW!）** | 科目、班級用拖曳排進格子（觸控螢幕也能點選）；節次與上下課時間可一鍵「自動推算」；**上課時間到自動把那一班設為目前班級**，抽籤、計分、座位表一起換；可存成圖片或 PDF |
+| ✅ **作業繳交（NEW!）** | 常用作業點一下就新增；點學生＝已交，右鍵＝補交／免交；自動列出缺交名單，一鍵複製到聯絡簿（可只寫座號保護隱私）；總覽可存 Excel |
+| 🙋 **上學打卡（NEW!）** | 學生到校點自己的名字或輸入座號就打卡，超過時間自動記遲到；即時顯示「已到／還沒到」，可記事假、病假、公假；全螢幕適合放在教室門口 |
+| 🗳 **即時投票／小測驗（NEW!）** | 學生用手機掃 QR Code 作答，即時長條圖；單選、複選、是非、簡答；記名或匿名、公布答案、成績存 Excel。**🌐 網路轉接**：老師電腦是有線網路、學生用 Wi-Fi 也能連 |
+| 🖨 **名單列印（NEW!）** | 11 種常用表格自動填好座號姓名：成績登記、作業登記、點名表、親師座談簽到、繳費回條、家長聯絡資料、集點、打掃檢核、個人名條…；可列印、存 PDF 或 Excel |
+| 📐 **各科畫板（NEW!）** | 一按就開螢幕畫筆並跳出各科背景圖：生字田字格、稿紙、英語四線三格、時鐘、坐標方格、分數、統計圖、地圖、球場、五線譜… |
+| ✏️ **便利貼手寫（NEW!）** | 便利貼按「🎨畫筆」就能直接寫字、畫重點：紅黑藍三色、直線、圓圈、🪄 形狀校正、橡皮擦、復原；畫的圖案可複製（透明背景）貼到簡報、Word、LINE。寫快也不斷水 |
+| 📌 **便利貼更好用** | 右下角、下緣、右緣都能拖曳調大小；拖曳不再卡頓；按「✕」會先問要不要刪除，選「否」就收合成📌圖釘，不怕誤刪 |
+| 🧩 **按鈕開關（NEW!）** | 介面與上課 → 按鈕開關：用不到的按鈕可以關掉，右鍵面板自動往前補位，畫面更清爽；隨時「全部顯示」恢復 |
+
+---
+
+## 🆕 v2.22.1 新功能
 
 | 新功能 | 一句話說明 |
 |---|---|
@@ -197,8 +213,9 @@
 * **📊 個人計分 ✕ 🏆 小組計分**：直覺加減分、全螢幕頒獎、查前 7 天紀錄。
 * **📢 常用廣播 ✕ ⏱ 倒數計時（可切換沙漏）✕ 🎡 抽籤轉盤 ✕ 🕐 考場時鐘看板（可倒數）✕ 🤫 全螢幕請安靜 ✕ 🐠 海底世界 ✕ 📒 聯絡簿黑板**
 * **⏺ 螢幕錄影 ✕ 🎙 錄音機 ✕ 🔗 網址／Wi-Fi QR Code ✕ 📷 QR 掃描 ✕ 🎓 上課模式**
+* **📅 課表 ✕ ✅ 作業繳交 ✕ 🙋 上學打卡 ✕ 🗳 即時投票／小測驗 ✕ 🖨 名單列印 ✕ 📐 各科畫板**
 * **🤐 教室分貝計 ✕ 📯 課堂音效盒 ✕ 🔊 電腦音量 ✕ 🧮 計算機**
-* **📝 桌面便利貼（剪貼簿點一下就能貼進便利貼）✕ 🔣 特殊符號面板 ✕ 📁 常用資料夾 ✕ 🔗 常用教學網頁 ✕ 🎮 教學遊戲**
+* **📝 桌面便利貼（可手寫、剪貼簿點一下就能貼進便利貼）✕ 🔣 特殊符號面板 ✕ 📁 常用資料夾 ✕ 🔗 常用教學網頁 ✕ 🎮 教學遊戲**
 * **🔤 複製文字點狗頭自動翻譯 ✕ ⚙ 電腦常用設定與快捷鍵**
 
 ---
@@ -232,7 +249,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.22.1.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.22.1/PuppySpriteInstall_v2.22.1.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.26.9.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.26.9/PuppySpriteInstall_v2.26.9.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。
@@ -241,6 +258,7 @@
 * **截圖取字／區塊翻譯**：使用 Windows 內建的文字辨識；要辨識日文、韓文等，請先在「設定 → 時間與語言 → 語言」加入該語言。區塊翻譯需要網路。
 * **從舊版升級**：直接安裝新版、裝到原本的資料夾即可，設定、便利貼、剪貼簿、計分板等資料都會保留。從 v2.15 以前升級的老師，手機快拍改成每台電腦各自的配對碼，請用手機重新掃一次 QR Code。
 * **螢幕錄影**：預設錄「系統預設麥克風」；錄影設定視窗裡的音量條會跳動，就表示收得到聲音。
+* **即時投票**：學生手機和電腦在同一個網路時直接連線（第一次開啟若 Windows 防火牆詢問，請按「允許」）；不同網路請切換「🌐 網路轉接」，需要電腦有 Microsoft Edge 或 Google Chrome。
 * **錄音機**：錄音檔存在「文件\汪汪小精靈錄音」，可以自己換資料夾；錄「電腦內部聲音」時，喇叭要有在播放聲音才錄得到。
 
 ---

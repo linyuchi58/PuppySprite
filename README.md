@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.26.9 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.28.0 正式版
 ### 互動桌面萌寵 ✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.26.9%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.28.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,9 +15,9 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.26.9/PuppySpriteInstall_v2.26.9.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.28.0/PuppySpriteInstall_v2.28.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.26.9/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.28.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
@@ -25,7 +25,17 @@
 
 ---
 
-## 🆕 v2.26.9 新功能一覽（v2.23 ～ v2.26 累積更新）
+## 🆕 v2.28.0 新功能一覽
+
+| 新功能 | 一句話說明 |
+|---|---|
+| 🕘 **最近使用（NEW!）** | 右鍵面板最上面多一排「最近使用」：常用工具、課堂小工具、系統設定裡最近按過的按鈕自動排在這裡（最新的在最前面，最多 2 列），常用的工具不用再往下找 |
+| 🧭 **小螢幕也看得到全部圖示** | 右鍵面板每列從 6 個改成 7 個，整個面板變矮；筆電、低解析度螢幕也能看到最下面的按鈕 |
+| ▲▼ **分類可以收起來** | 每個分類名稱旁有一個大按鈕「▲ 收起分類圖示／▼ 展開分類圖示（N 個）」，不常用的分類收起來，畫面更清爽；收起的分類會記住，重開程式也一樣 |
+
+---
+
+## 🆕 v2.26.9 新功能（v2.23 ～ v2.26 累積更新）
 
 | 新功能 | 一句話說明 |
 |---|---|
@@ -193,6 +203,7 @@
 
 ## 🛠️ 課堂與演講互動工具箱
 
+* **🗂 右鍵工具面板**：最上面「🕘 最近使用」自動排出最近按過的工具；分類可收起、每列 7 個圖示，小螢幕也看得到全部；用不到的按鈕可在「按鈕開關」隱藏。
 * **🔦 聚光燈 ✕ 即時放大鏡**：
   * 開著聚光燈也能直接用滑鼠點簡報、按連結。
   * 右鍵叫出圓形快選單；滾輪 1x～4x 即時放大。
@@ -249,7 +260,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.26.9.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.26.9/PuppySpriteInstall_v2.26.9.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.28.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.28.0/PuppySpriteInstall_v2.28.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

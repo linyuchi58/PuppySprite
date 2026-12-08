@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.30.0 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.32.0 正式版
 ### 互動桌面萌寵 ✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.30.0%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.32.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,13 +15,30 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.30.0/PuppySpriteInstall_v2.30.0.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.32.0/PuppySpriteInstall_v2.32.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.30.0/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.32.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 </div>
+
+---
+
+## 🆕 v2.32.0 新功能一覽
+
+| 新功能 | 一句話說明 |
+|---|---|
+| 📋 **打卡查詢重設計（NEW!）** | 「編輯打卡活動清單」裡每個活動可展開明細，以表格呈現 7 天內的「日期 × 班級」，每格顯示打卡人數，有「🔁 重開打卡」（帶入指定日期和班級直接開打卡視窗）與「🗑 清空（只清那格）」兩個操作 |
+
+---
+
+## 🆕 v2.31.0 新功能一覽
+
+| 新功能 | 一句話說明 |
+|---|---|
+| 📋 **打卡（全新設計，取代上學打卡）** | 右鍵面板「📋 打卡」→ 選活動 → 開打卡視窗；支援多活動同時進行，不同班級可各開一個視窗；活動名稱亮黃底黑字；打卡時顯示「學生名 ＋【活動名】完成！」橫幅 |
+| 🔇 **靜音模式修正** | 靜音時保留倒數計時鈴、廣播叮咚聲、請安靜鳥叫、上下課鐘聲、五線譜音符、錄音機播放；只靜音狗狗音效和功能性 UI 音效（提示音、鼓聲、掌聲等） |
 
 ---
 
@@ -232,7 +249,7 @@
 * **📊 個人計分 ✕ 🏆 小組計分**：直覺加減分、全螢幕頒獎、查前 7 天紀錄。
 * **📢 常用廣播 ✕ ⏱ 倒數計時（可切換沙漏）✕ 🎡 抽籤轉盤 ✕ 🕐 考場時鐘看板（可倒數）✕ 🤫 全螢幕請安靜 ✕ 🐠 海底世界 ✕ 📒 聯絡簿黑板**
 * **⏺ 螢幕錄影 ✕ 🎙 錄音機 ✕ 🔗 網址／Wi-Fi QR Code ✕ 📷 QR 掃描 ✕ 🎓 上課模式**
-* **📅 課表 ✕ ✅ 作業繳交 ✕ 🙋 上學打卡 ✕ 🗳 即時投票／小測驗 ✕ 🖨 名單列印 ✕ 📐 各科畫板**
+* **📅 課表 ✕ ✅ 作業繳交 ✕ 📋 打卡 ✕ 🗳 即時投票／小測驗 ✕ 🖨 名單列印 ✕ 📐 各科畫板**
 * **🤐 教室分貝計 ✕ 📯 課堂音效盒 ✕ 🔊 電腦音量 ✕ 🧮 計算機**
 * **📝 桌面便利貼（可手寫、剪貼簿點一下就能貼進便利貼）✕ 🔣 特殊符號面板 ✕ 📁 常用資料夾 ✕ 🔗 常用教學網頁 ✕ 🎮 教學遊戲**
 * **🔤 複製文字點狗頭自動翻譯 ✕ ⚙ 電腦常用設定與快捷鍵**
@@ -268,7 +285,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.30.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.30.0/PuppySpriteInstall_v2.30.0.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.32.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.32.0/PuppySpriteInstall_v2.32.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

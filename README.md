@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.32.0 正式版
-### 互動桌面萌寵 ✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
+# 🐾 PuppySprite《汪汪小精靈》v2.36.0 正式版
+### 互動桌面萌寵（🫧 3D 融合造型角色）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.32.0%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.36.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,13 +15,29 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.32.0/PuppySpriteInstall_v2.32.0.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.36.0/PuppySpriteInstall_v2.36.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.32.0/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.36.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 </div>
+
+---
+
+## 🆕 v2.33.0～v2.36.0 新功能一覽（3D 角色大升級）
+
+| 新功能 | 一句話說明 |
+|---|---|
+| 🐶 **新角色「汪汪」（NEW!）** | 預設狗狗的 3D 柯基版：白色口鼻、大立耳、白胸毛、紅項圈加小鈴鐺；7 種毛色（原色、奶油柯基、柴犬、黑頭三色、哈士奇、巧克力、草莓牛奶） |
+| 🐱 **新角色「虎斑喵」（NEW!）** | 原創虎斑貓：額頭 M 字紋、臉頰紋、背紋、條紋尾巴；6 種毛色（原色、灰虎斑、棕虎斑、奶茶虎斑、銀白虎斑、薄荷喵） |
+| 🫧 **融合造型** | 右鍵面板「✨ 畫質」新增「🫧 融合」：頭和身體像黏土捏的一整塊，接縫變成平順弧線。QQ龍（照老師原設計重做：口鼻前凸、大眼睛、大肚皮、長尾巴）、小熊可可、小藍龍都改成融合造型。第一次切換會在背景計算約 1 分鐘（頭上有進度條），之後就記住 |
+| 🎨 **三種畫質** | 🧱 經典（跟以前一樣）、🎨 標準（預設，柔和光影＋光澤亮點）、✨ 高畫質（邊緣平滑、真正漸層），電腦太慢會自動改回標準 |
+| 🤪 **搞笑動作** | 12 個誇張逗趣的動作：喝珍奶、打嗝、放屁、頭暈、託腮嘆氣、扭屁股、打噴嚏、打瞌睡、抓抓頭、秀肌肉、躲貓貓、踩到香蕉皮，還有角色專屬表演（龍噴火失敗、熊舔蜂蜜、貓洗洗臉…）。右鍵面板寵物區有「🤪 搞笑動作」頁可直接點 |
+| 🛋 **耍廢動作** | 躺平、吃洋芋片、滑手機、伸懶腰、抓肚子、放空、舔冰淇淋（吃太快頭好冰）；累了比較常耍廢。專屬表演：狗「追尾巴」「拜託拜託」、貓「踩踩」「玩毛線球」、龍「恐龍吼」、熊「大熊抱抱」 |
+| 🍖 **想吃的東西＋新食物** | 餓的時候頭上泡泡會出現這個角色最想吃的；新增珍奶、骨頭、冰淇淋、甜甜圈、莓果、鮪魚罐頭、洋芋片，餵對了會特別開心 |
+| 👕 **專屬裝扮** | 汪汪 4 件（藍色小領巾、骨頭髮夾、小水手帽、飛盤）、虎斑喵 3 件（鈴鐺項圈、小魚帽、毛線球）、小熊可可多 3 件（蜂蜜罐、畫家貝雷帽、紳士領結） |
+| 🤫 **課堂友善** | 只要在靜音、上課模式或守候之眼，放屁和打嗝都不會出現（自己演、連戳、餵食都不會），其他搞笑動作照常 |
 
 ---
 
@@ -285,7 +301,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.32.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.32.0/PuppySpriteInstall_v2.32.0.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.36.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.36.0/PuppySpriteInstall_v2.36.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

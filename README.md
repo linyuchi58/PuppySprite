@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.61.2 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.66.0 正式版
 ### 互動桌面萌寵（🫧 3D 融合造型角色 ✕ 🎄 桌面聖誕）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.61.2%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.66.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,13 +15,27 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.61.2/PuppySpriteInstall_v2.61.2.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.66.0/PuppySpriteInstall_v2.66.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.61.2/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.66.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 </div>
+
+---
+
+## 🆕 v2.62.0～v2.66.0 更新內容（手機快拍加密、介面改成清新風格、夾娃娃機調整、選擇角色所在螢幕）
+
+| 項目 | 說明 |
+|---|---|
+| 🔒 **手機快拍、語音輸入加密** | 手機傳到電腦的照片和文字會先加密，金鑰只在電腦上的 QR Code 裡，經過的中繼伺服器看不到內容。每次打開「手機快拍」或「語音輸入」都會換新的配對碼，請用手機重新掃一次 QR Code；手機收到後電腦端不再發出音效，上課比較安靜 |
+| 🎨 **常用工具換成清新淺色介面** | 截圖小卡、剪貼簿圖片庫、剪貼簿面板、便利貼、手機快拍改成淺色版面，按鈕文字完整顯示，也比較不佔畫面；截圖小卡的預覽變大 |
+| 🖥 **角色在哪個螢幕** | 角色區新增「🖥 螢幕」，可選主螢幕、第二螢幕（例如投影機）或延伸桌面（角色會在相鄰的螢幕之間走動，也可以直接拖過去） |
+| 🎄 **桌面聖誕：不擋工作視窗** | 工具列新增「🪟 視窗在前」（預設開）：雪人、禮物會退到正在使用的視窗後面，工具列一直看得到；也修正舊積雪浮在放大視窗上方的問題 |
+| 🧸 **夾娃娃機調整** | 天花板改成均勻燈板，夾子影子在正下方、會落在最上層的禮物上，外圈多一圈淺影比較好找；投幣改成會發光的按鈕和投幣動畫；機台自動放大；搖桿變大、中間有精準區，另有「🐢 慢速」開關 |
+
+> 📱 手機端網頁已同步更新。新版電腦端只接受加密的連線：請用手機掃電腦上的 QR Code（會自動帶入金鑰）；手動輸入配對碼的話，手機會提示「🔒 請掃電腦上的 QR Code」。
 
 ---
 
@@ -320,7 +334,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.61.2.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.61.2/PuppySpriteInstall_v2.61.2.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.66.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.66.0/PuppySpriteInstall_v2.66.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

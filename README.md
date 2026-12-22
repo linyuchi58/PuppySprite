@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.67.0 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.68.1 正式版
 ### 互動桌面萌寵（🫧 3D 融合造型角色 ✕ 🎄 桌面聖誕）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.67.0%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.68.1%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,13 +15,22 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.67.0/PuppySpriteInstall_v2.67.0.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.68.1/PuppySpriteInstall_v2.68.1.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.67.0/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.68.1/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 </div>
+
+---
+
+## 🆕 v2.68.0～v2.68.1 更新內容（打卡可設定遲到時間）
+
+| 項目 | 說明 |
+|---|---|
+| ⏰ **打卡可設定遲到時間** | 「打卡活動管理」裡每個活動可以各自設定「超過幾點幾分算遲到」，空白就是不計遲到。超過時間打卡的格子會變橘色並寫上時間；打完卡按右鍵可以改成遲到或準時。打卡視窗上方會顯示遲到時間，點一下就能修改；活動明細也多了一欄遲到人數 |
+| 🔧 **打卡明細顯示班級名稱** | 活動明細的「班級」欄和清空時的確認訊息，改成顯示「六年一班」這樣的班級名稱，不再是一串代碼 |
 
 ---
 
@@ -334,7 +343,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.67.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.67.0/PuppySpriteInstall_v2.67.0.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.68.1.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.68.1/PuppySpriteInstall_v2.68.1.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

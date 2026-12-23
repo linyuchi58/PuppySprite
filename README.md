@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.68.1 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.69.0 正式版
 ### 互動桌面萌寵（🫧 3D 融合造型角色 ✕ 🎄 桌面聖誕）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.68.1%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.69.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,13 +15,24 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.68.1/PuppySpriteInstall_v2.68.1.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.69.0/PuppySpriteInstall_v2.69.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.68.1/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.69.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 </div>
+
+---
+
+## 🆕 v2.69.0 更新內容（桌上名牌：插圖、拖曳文字、新風格）
+
+| 項目 | 說明 |
+|---|---|
+| 🪪 **桌上名牌可以加插圖** | 可以加入圖片檔、內建小圖案或剪貼簿裡的圖片；在預覽上直接拖曳移動、拉四角改大小，所有名牌會一起套用 |
+| ✋ **說明文字可以拖曳** | 名牌上方和下方的說明文字，也能在預覽上拖曳位置、拉四角改大小；靠近正中間會自動對齊，「文字還原」可以回到原位 |
+| 🎨 **新增 10 種風格** | 薄荷葉子、晴空白雲、檸檬汽水、小熊餅乾、貓咪腳印、彩虹星星、墨綠金線、灰藍簡約、和風櫻花、和風青海波，現在共 19 種 |
+| 🔠 **姓名可以更大** | 姓名大小上限從 150 調到 180 |
 
 ---
 
@@ -343,7 +354,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.68.1.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.68.1/PuppySpriteInstall_v2.68.1.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.69.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.69.0/PuppySpriteInstall_v2.69.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

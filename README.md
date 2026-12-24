@@ -21,6 +21,8 @@
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
+<sub>🍎 使用 Mac？另有 [Mac 功能簡化版汪汪小精靈](https://github.com/linyuchi58/PuppySprite/releases/tag/mac-1.1.1)</sub>
+
 </div>
 
 ---

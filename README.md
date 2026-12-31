@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.73.0 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.75.2 正式版
 ### 互動桌面萌寵（🫧 3D 融合造型角色 ✕ 🎄 桌面聖誕）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.73.0%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.75.2%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,15 +15,29 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.73.0/PuppySpriteInstall_v2.73.0.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.75.2/PuppySpriteInstall_v2.75.2.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.73.0/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.75.2/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 <sub>🍎 使用 Mac？另有 [Mac 功能簡化版汪汪小精靈](https://github.com/linyuchi58/PuppySprite/releases/tag/mac-1.1.1)</sub>
 
 </div>
+
+---
+
+## 🆕 v2.74.0～v2.75.2 更新內容（🖼 截圖外框 40 款、作品套框、更省資源）
+
+| 項目 | 說明 |
+|---|---|
+| 🖼 **截圖外框 40 款** | 截圖後展開小卡上的「外框」就能選：基本 10 款（灰框、陰影、白邊相片、木框、金框…），可愛外框 30 款（甜美、昆蟲、花草、學習、動物節慶）。選一次就會記住，之後每次截圖自動套用；預設不套用 |
+| 🌄 **作品套框** | 新工具：選一張學生作品的照片，套上外框，直接存成 A4 PDF 列印張貼；手機直拍的照片會自動轉正 |
+| ⚡ **截圖後自動貼上** | 小卡上勾選「截圖後自動貼到這個軟體」，之後截完圖就直接貼過去；預設不勾，重新開啟程式會回到不勾 |
+| 💾 **另存多了 JPG、A4 PDF** | 截圖另存時可以選 PNG、JPG 或 A4 PDF |
+| 🔋 **更省資源** | 電腦閒置 3 分鐘以上，角色動畫會自動放慢，一動就恢復；夾娃娃機等待投幣時也比較不耗電 |
+
+> 小提醒：可愛外框角落的插圖會稍微蓋到圖片邊角；去背過的圖不會套外框，按「原圖」就會出現。
 
 ---
 
@@ -307,8 +321,10 @@
   * **⚡ 貼到 Word（…）▾**：可選最近用過的 6 個軟體，免切換視窗、免按 Ctrl+V
   * **🎨 放大編輯**：透明橡皮擦、畫筆，可復原／重做
   * **🔤 取字**：圖片裡的字變成文字，中文字之間不會多出空白
+  * **🖼 外框**：40 款外框（基本＋可愛風），選了會記住，之後自動套用；可另存 PNG、JPG 或 A4 PDF
   * **📌 釘選**：截圖變成置頂小圖，滾輪縮放、Ctrl+滾輪調透明度；雙擊可拉大小、旋轉、翻轉
   * **💾 另存 PNG**
+* **🌄 作品套框**：學生作品的照片加上外框，存成 A4 PDF 就能列印張貼。
 * **📜 `F9` 捲動截圖**：自動往下捲，把整頁網頁或文件接成一張長圖，拍完在「長圖檢視」裡放大、選範圍、裁剪、另存。
 * **⌨ 快捷鍵可以自己選**：在「註冊與設定」裡，可以改成按兩下 Shift、按兩下 Ctrl 或 Pause。
 * **剪貼簿記圖片**：最近的截圖都在剪貼簿裡（張數可以自己設定），點一下就能再貼；🖼 圖片庫可以多選依序貼上，常用的圖放進「收藏1～3」（可改名）就不會被擠掉。
@@ -380,7 +396,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.73.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.73.0/PuppySpriteInstall_v2.73.0.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.75.2.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.75.2/PuppySpriteInstall_v2.75.2.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

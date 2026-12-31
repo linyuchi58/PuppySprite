@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.70.0 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.73.0 正式版
 ### 互動桌面萌寵（🫧 3D 融合造型角色 ✕ 🎄 桌面聖誕）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.70.0%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.73.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,15 +15,28 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.70.0/PuppySpriteInstall_v2.70.0.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.73.0/PuppySpriteInstall_v2.73.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.70.0/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.73.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 <sub>🍎 使用 Mac？另有 [Mac 功能簡化版汪汪小精靈](https://github.com/linyuchi58/PuppySprite/releases/tag/mac-1.1.1)</sub>
 
 </div>
+
+---
+
+## 🆕 v2.71.0～v2.73.0 更新內容（📜 捲動截圖、長圖檢視、自選截圖快捷鍵）
+
+| 項目 | 說明 |
+|---|---|
+| 📜 **捲動截圖** | 按 `F9`，點一下網頁或文件視窗（也可以拖曳自己框範圍），就會自動往下捲，接成一張長圖並複製好。按空白鍵可切換「從現在的位置往下」或「先回到最上面」；按 Esc 隨時停止，已拍到的會留下來 |
+| 🔍 **長圖檢視** | 拍完自動打開：滾輪上下看、Ctrl＋滾輪放大縮小、左鍵拖曳選範圍，再複製、裁剪、去背、編輯、取字，或另存成 PNG、JPG、PDF |
+| ⌨ **截圖快捷鍵可以自己選** | 框選截圖：`F3`（預設）、按兩下 Shift 或 Pause；捲動截圖：`F9`（預設）、按兩下 Ctrl 或 Pause |
+| ⚙ **註冊與設定** | 原本的「關於註冊」改名，截圖快捷鍵就在這裡選；視窗放不下時可以往下捲 |
+
+> 小提醒：網頁有固定的側邊欄時，側邊欄會在長圖裡重複出現；拖曳只框中間的內容，或拍完再裁剪就可以。
 
 ---
 
@@ -296,6 +309,8 @@
   * **🔤 取字**：圖片裡的字變成文字，中文字之間不會多出空白
   * **📌 釘選**：截圖變成置頂小圖，滾輪縮放、Ctrl+滾輪調透明度；雙擊可拉大小、旋轉、翻轉
   * **💾 另存 PNG**
+* **📜 `F9` 捲動截圖**：自動往下捲，把整頁網頁或文件接成一張長圖，拍完在「長圖檢視」裡放大、選範圍、裁剪、另存。
+* **⌨ 快捷鍵可以自己選**：在「註冊與設定」裡，可以改成按兩下 Shift、按兩下 Ctrl 或 Pause。
 * **剪貼簿記圖片**：最近的截圖都在剪貼簿裡（張數可以自己設定），點一下就能再貼；🖼 圖片庫可以多選依序貼上，常用的圖放進「收藏1～3」（可改名）就不會被擠掉。
 
 ### 📷 5. 實物投影機 ✕ 👤 講師浮動鏡頭
@@ -365,7 +380,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.70.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.70.0/PuppySpriteInstall_v2.70.0.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.73.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.73.0/PuppySpriteInstall_v2.73.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。

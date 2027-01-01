@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🐾 PuppySprite《汪汪小精靈》v2.75.2 正式版
+# 🐾 PuppySprite《汪汪小精靈》v2.76.0 正式版
 ### 互動桌面萌寵（🫧 3D 融合造型角色 ✕ 🎄 桌面聖誕）✕ 手機跨裝置工作站 ✕ 📅 課表・🗳 即時投票・✅ 作業繳交 ✕ 🎙 錄音剪輯 ✕ 全能課堂教學神器
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/badge/Version-v2.75.2%20Latest-success?style=for-the-badge)
+![Release](https://img.shields.io/badge/Version-v2.76.0%20Latest-success?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/linyuchi58/PuppySprite/total?style=for-the-badge&color=brightgreen&logo=github)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 
@@ -15,15 +15,28 @@
 
 <br/>
 
-[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.75.2/PuppySpriteInstall_v2.75.2.exe)
+[![Download EXE](https://img.shields.io/badge/💻_點此下載-自動安裝版_(.exe)-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.76.0/PuppySpriteInstall_v2.76.0.exe)
 &nbsp;&nbsp;
-[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.75.2/PuppySprite_GreenVersion.zip)
+[![Download ZIP](https://img.shields.io/badge/💼_點此下載-免安裝綠色版_(.zip)-blue?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/linyuchi58/PuppySprite/releases/download/v2.76.0/PuppySprite_GreenVersion.zip)
 
 <sub>👉 個人/家用電腦推薦下載 **安裝版 (.exe)**；學校公用/無權限電腦推薦下載 **免安裝綠色版 (.zip)**</sub>
 
 <sub>🍎 使用 Mac？另有 [Mac 功能簡化版汪汪小精靈](https://github.com/linyuchi58/PuppySprite/releases/tag/mac-1.1.1)</sub>
 
 </div>
+
+---
+
+## 🆕 v2.76.0 更新內容（📁 手機傳檔）
+
+| 項目 | 說明 |
+|---|---|
+| 📁 **手機傳檔（NEW!）** | 新工具：手機掃 QR Code，就能挑任何檔案（照片、影片、文件、壓縮檔…，可以一次選很多個）直接存進電腦指定的資料夾 |
+| ⚡ **自動挑最快的路** | 手機和電腦在同一個網路時直接傳，不經過第三方；不同網路才經第三方轉送。都不通時改走雲端通道（一次約 60 MB 以內） |
+| 🔒 **全程加密** | 檔案先在手機加密才送出，只有您的電腦解得開；每次打開視窗都換新的 QR Code |
+| 🔁 **斷線會接著傳** | 傳到一半斷線會自動重連，從斷掉的地方繼續；同名檔案自動加 (1)，不會蓋掉舊檔 |
+
+> 小提醒：第一次打開時 Windows 防火牆可能會詢問，請按「允許」。學校網路擋住自動直傳時，按視窗裡的「同一個 Wi‑Fi 直傳」再掃一次。
 
 ---
 
@@ -396,7 +409,7 @@
 * **作業系統**：Windows 10 / Windows 11（64-bit）
 * **安裝與使用方式**：
   * **方式 A（自動安裝版，推薦一般個人筆電）**：
-    1. 下載 [`PuppySpriteInstall_v2.75.2.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.75.2/PuppySpriteInstall_v2.75.2.exe)。
+    1. 下載 [`PuppySpriteInstall_v2.76.0.exe`](https://github.com/linyuchi58/PuppySprite/releases/download/v2.76.0/PuppySpriteInstall_v2.76.0.exe)。
     2. 雙擊執行安裝檔，依提示點選「下一步」，桌面即會自動建立捷徑！
   * **方式 B（免安裝綠色版，推薦學校公用/無管理員權限電腦）**：
     1. 前往 [Releases 發布頁面](https://github.com/linyuchi58/PuppySprite/releases/latest) 下載 `PuppySprite_GreenVersion.zip` 壓縮檔。
